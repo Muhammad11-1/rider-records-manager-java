@@ -1,6 +1,6 @@
 # RiderHub — Food Delivery Rider Management
 
-RiderHub is a Java Swing desktop application created for **COMP228 Lab 1**. It provides a simple interface for maintaining food-delivery rider profiles and saves the information in an Excel workbook.
+RiderHub is a Java Swing desktop application. It provides a simple interface for maintaining food-delivery rider profiles and saves the information in an Excel workbook.
 
 ## What it does
 
